@@ -1,5 +1,5 @@
 {
-  "name": "@automatalabs/mcp-server-playwright",
+  "name": "@iflow-mcp/mcp-server-playwright",
   "version": "1.2.1",
   "description": "MCP server for browser automation using Playwright",
   "license": "MIT",
